@@ -21,7 +21,7 @@ from telebot import apihelper, types
 IS_VERCEL = bool(os.environ.get("VERCEL") or os.environ.get("VERCEL_ENV"))
 BASE_STORAGE_DIR = "/tmp" if IS_VERCEL else "."
 
-DEFAULT_BOT_TOKEN = os.environ.get("BOT_TOKEN", "9267969658:AAG9288cDw1vAM44dyLdiinerz6RUA1arkE").strip()
+DEFAULT_BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 DB_FILE = os.path.join(BASE_STORAGE_DIR, "kino_bot_pro_ultimate.db")
 BACKUP_DIR = os.path.join(BASE_STORAGE_DIR, "backups")
 LOG_FILE = os.path.join(BASE_STORAGE_DIR, "kino_bot_pro.log")
